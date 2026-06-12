@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+confluent-kafka
+boto3
+redis
+httpx
+asyncpg

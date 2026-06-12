@@ -1,0 +1,7 @@
+.env
+docker-data/
+pgdata/
+kafka-data/
+.localstack/
+expire_lambda.zip
+*.zip

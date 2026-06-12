@@ -1,0 +1,5 @@
+# Set default behavior to automatically normalize line endings to LF on commit
+* text=auto eol=lf
+
+# Force Bash scripts to always have LF line endings (Crucial for Docker/LocalStack)
+*.sh text eol=lf
